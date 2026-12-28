@@ -7,6 +7,7 @@
 - <b>Python</b>
   - [Phishing Email Analyzer](https://github.com/L1LF1NG3R/phishing-email-analyzer)
   - [Interview Email Sorter](https://github.com/L1LF1NG3R/interview-email-sorter)
+  - [Dating App Algorithm Simulation](https://github.com/L1LF1NG3R/dating-app-algorithm-simulation)
  
 <h2>👾 Security Labs</h2>
 
